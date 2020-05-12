@@ -25,3 +25,7 @@ Nesta página o usuário poderá filtrar
 * Por nick
 * por Região (Cidade, uf, país)
 
+
+# desenvolvimento
+as 4 páginas devem estar prontas até o dia 19/05/20 para que se possa dar continuidade no planejamento do desenvolvimento do projeto.
+
